@@ -1,0 +1,22 @@
+# Hierarchical Crew Execution Configuration
+# ------------------------------------------
+# Adjust these settings to customize the crew behavior.
+
+manager:
+  # LLM for the manager agent. Use a capable model for better delegation.
+  llm: "openai/gpt-4o"
+  # Set to true to use a custom manager agent with defined role/goal/backstory.
+  # Set to false to let CrewAI create a default manager using manager.llm.
+  use_custom_agent: true
+
+specialists:
+  # LLM for specialist agents (researcher, writer, editor).
+  llm: "openai/gpt-4o-mini"
+
+crew:
+  # Enable verbose logging to see delegation decisions.
+  verbose: true
+  # Enable memory for cross-task context retention.
+  memory: false
+  # Enable planning mode -- manager creates a strategy before delegating.
+  planning: false
